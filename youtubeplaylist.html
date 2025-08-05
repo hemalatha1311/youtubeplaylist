@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Home | Music Playlist</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fafafa;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      background-color: #6a4c93;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      margin-bottom: 5px;
+    }
+
+    nav {
+      background-color: #4a3c69;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #e0c3fc;
+    }
+
+    /* Main Content */
+    main {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .video-card {
+      background-color: #a28ca4;
+      border: 1px solid #2b2626;
+      border-radius: 8px;
+      width: 300px;
+      transition: box-shadow 0.3s;
+    }
+
+    .video-card:hover {
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .thumbnail img {
+      width: 100%;
+      border-top-left-radius: 8px;
+      border-top-right-radius: 8px;
+    }
+
+    .info {
+      padding: 15px;
+    }
+
+    .info h3 {
+      margin: 0 0 10px;
+      font-size: 18px;
+    }
+
+    .info a {
+      text-decoration: none;
+      color: #23051e;
+    }
+
+    .info a:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #4a3c69;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🎵 My YouTube Music Playlist</h1>
+    <p>Listen, Learn & Groove</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Songs</a>
+    <a href="#">Podcasts</a>
+    <a href="#">Learning</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <main>
+    <h2>Featured Videos</h2>
+
+    <div class="gallery">
+
+      <!-- Video 1 -->
+      <div class="video-card">
+        <div class="thumbnail">
+          <a href="https://www.youtube.com/watch?v=zjCym2SMDGs" target="_blank">
+            <img src="https://img.youtube.com/vi/zjCym2SMDGs/hqdefault.jpg" alt="Arya 2 Thumbnail">
+          </a>
+        </div>
+        <div class="info">
+          <h3>Song</h3>
+          <a href="https://www.youtube.com/watch?v=zjCym2SMDGs" target="_blank">Arya 2</a>
+        </div>
+      </div>
+
+      <!-- Video 2 -->
+      <div class="video-card">
+        <div class="thumbnail">
+          <a href="https://www.youtube.com/watch?v=5sMRNqCIJQE" target="_blank">
+            <img src="https://img.youtube.com/vi/5sMRNqCIJQE/hqdefault.jpg" alt="Raw Talks Thumbnail">
+          </a>
+        </div>
+        <div class="info">
+          <h3>Podcast</h3>
+          <a href="https://www.youtube.com/watch?v=5sMRNqCIJQE" target="_blank">Raw Talks with VK</a>
+        </div>
+      </div>
+
+      <!-- Video 3 -->
+      <div class="video-card">
+        <div class="thumbnail">
+          <a href="https://www.youtube.com/watch?v=EjavYOFoJJ0" target="_blank">
+            <img src="https://img.youtube.com/vi/EjavYOFoJJ0/hqdefault.jpg" alt="Jenny C Lecture">
+          </a>
+        </div>
+        <div class="info">
+          <h3>Learning</h3>
+          <a href="https://www.youtube.com/watch?v=EjavYOFoJJ0" target="_blank">Jenny's C Programming</a>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 My YouTube Playlist. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
